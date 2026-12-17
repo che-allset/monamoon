@@ -6,3 +6,4 @@ Static site (HTML/CSS/JS, no build step). Deploy to Vercel as-is: framework pres
 - Gallery photos: `assets/img/`
 - WhatsApp number and texts: `js/main.js` (`WA`, `T`) and `index.html`
 - After the domain is known, make `og:image` in `index.html` an absolute URL so link previews work.
+- Logo files: `assets/brand/` (mark, wordmark, lockup as SVG, favicon and app icon).
