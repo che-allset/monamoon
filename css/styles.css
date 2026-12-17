@@ -177,3 +177,7 @@ address{font-style:normal;font-size:1.2rem;margin-bottom:1.4rem}
   .js .reveal{opacity:1;transform:none}
 }
 h1,h2,h3{text-wrap:balance}p{text-wrap:pretty}
+.hours{margin:0 0 1.4rem;font-size:1.05rem}
+.hours dt{font-size:.78rem;letter-spacing:.24em;text-transform:uppercase;color:var(--oak);margin-bottom:.5rem}
+.hours dd{margin:0;display:flex;justify-content:space-between;gap:1.5rem;max-width:25rem;padding:.55rem 0;border-bottom:1px solid rgba(21,19,15,.12)}
+.hours b{font-weight:400}
