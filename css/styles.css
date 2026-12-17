@@ -181,3 +181,11 @@ h1,h2,h3{text-wrap:balance}p{text-wrap:pretty}
 .hours dt{font-size:.78rem;letter-spacing:.24em;text-transform:uppercase;color:var(--oak);margin-bottom:.5rem}
 .hours dd{margin:0;display:flex;justify-content:space-between;gap:1.5rem;max-width:25rem;padding:.55rem 0;border-bottom:1px solid rgba(21,19,15,.12)}
 .hours b{font-weight:400}
+@media (max-width:980px){
+  .gallery__grid{columns:auto;display:grid;grid-template-columns:repeat(2,1fr);gap:.7rem}
+  .shot{margin:0;aspect-ratio:4/5}
+  .shot img{height:100%;object-fit:cover}
+  .shot[data-full=stripes] img{object-position:50% 22%}
+  .shot[data-full=windows],.shot[data-full=interior]{grid-column:1/-1;aspect-ratio:3/2}
+}
+@media (max-width:520px){.gallery__grid{gap:.5rem}}
