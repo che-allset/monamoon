@@ -185,6 +185,7 @@ h1,h2,h3{text-wrap:balance}p{text-wrap:pretty}
   .gallery__grid{columns:auto;display:grid;grid-template-columns:repeat(2,1fr);gap:.7rem}
   .shot{margin:0;aspect-ratio:4/5}
   .shot img{height:100%;object-fit:cover}
-  .shot[data-full=counter]{grid-column:1/-1;aspect-ratio:3/2}
+  .shot[data-full=stripes] img{object-position:50% 22%}
+  .shot[data-full=windows],.shot[data-full=interior]{grid-column:1/-1;aspect-ratio:3/2}
 }
 @media (max-width:520px){.gallery__grid{gap:.5rem}}
